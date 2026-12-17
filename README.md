@@ -91,4 +91,12 @@ Portfolio-Management-System/
 - [x] Advanced Filtering and Search in Project Gallery
 - [x] Direct "Open/Download" PDF asset pipeline
 
+---
+
+## 📄 License
+
+Distributed under the **MIT License**. See `LICENSE` for details.
+
+---
+
 **Author**: [@cymriccc](https://github.com/cymriccc), [@tineetot](https://github.com/tineetot)
