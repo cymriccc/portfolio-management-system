@@ -8,6 +8,12 @@
 
 **Vantage Portfolio Management System** is a professional desktop-based management application engineered for developers and creatives to organize, showcase, filter, and synchronize their project portfolios. Built with **Java Swing** and integrated with **MySQL** via JDBC for secure, multi-user data persistence.
 
+<p align="center">
+  <img src="assets/vantage-poster.png" 
+       alt="vantage System Showcase"
+       width="100%">
+</p>
+
 > **Academic Note:** This application was developed and completed as part of the BSIT-MWA coursework at National University.
 
 ---
